@@ -2,3 +2,6 @@ nodeLinker: hoisted
 
 onlyBuiltDependencies:
   - unrs-resolver
+
+patchedDependencies:
+  react-native-screens: patches/react-native-screens.patch
